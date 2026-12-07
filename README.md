@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**rahul25528/rahul25528** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rahul S 👋
 
-Here are some ideas to get you started:
+### Software Developer | Python | SQL | Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science Engineering graduate passionate about
+software engineering, problem-solving, backend development
+and building reliable applications.
+
+## Technical Skills
+
+- Languages: Python, SQL, JavaScript
+- Backend: Flask, REST APIs
+- Frontend: HTML, CSS, JavaScript
+- Databases: MySQL
+- Tools: Git, GitHub, Docker, VS Code
+- Core Concepts: DSA, OOP, DBMS, SDLC
+
+## Current Focus
+
+- Distributed systems
+- System design
+- Backend engineering
+- Software testing
+- Data structures and algorithms
+
+## Featured Projects
+
+- [Flight Booking System](https://github.com/rahul25528/flight-booking-system)
+- [Real-Time Weather App](https://github.com/rahul25528/WeatherApp)
+- [Telecom Churn Analysis](https://github.com/rahul25528/Telecom-Churn-Analysis)
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/rahul-2k)
+- [HackerRank](https://www.hackerrank.com/profile/rahuls25528)
+
+Open to entry-level Software Engineer and SDE opportunities.
