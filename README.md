@@ -35,4 +35,5 @@ and building reliable applications.
 - [LinkedIn](https://www.linkedin.com/in/rahul-2k)
 - [HackerRank](https://www.hackerrank.com/profile/rahuls25528)
 - [LeetCode](https://leetcode.com/u/iF7v1j0ckB/)
+  
 Open to entry-level Software Engineer and SDE opportunities.
